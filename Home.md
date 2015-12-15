@@ -9,7 +9,7 @@ Initial Tech tiles drawn at start of game are 12 for 2 players, 14 for 3 players
 Round 2+ the amount of tech tiles drawn is 4 for 2 players, 6 for 3 players, 7 for 4 players, 8 for 5 players, 9 for six players.
 
 0.0.1:
-
+`
 1.  Start of app
 1.1. - Players can create a new game
 1.1.1. - New game will have key that can be shared, to other players can "join" game
@@ -22,3 +22,4 @@ Round 2+ the amount of tech tiles drawn is 4 for 2 players, 6 for 3 players, 7 f
 1.5.2. - Leader can "end" round
 1.6. - Leader ends the round
 1.6.1. - Once the round is ended, additional tech tiles are selected randomly, and 1.4+ is repeated
+`
