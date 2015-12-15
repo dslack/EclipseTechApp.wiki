@@ -11,6 +11,7 @@ Round 2+ the amount of tech tiles drawn is 4 for 2 players, 6 for 3 players, 7 f
 Version 0.0.1:
 `
 1  Start of app
+
 1.1 - Players can create a new game
 1.1.1 - New game will have key that can be shared, to other players can "join" game
 1.2 - Players can join a new game
